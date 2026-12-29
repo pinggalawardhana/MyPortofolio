@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinggala Wisnu Gali Wardhana — Portfolio</title>
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Inter (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <!-- Jika pakai Flask, ganti href menjadi: {{ url_for('static', filename='style.css') }} -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand">Pinggala Wisnu</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Expertise</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="kicker">UNDERGRADUATE ENGINEER & RESEARCHER</p>
+        <h1>Pinggala Wisnu Gali Wardhana</h1>
+        <p class="hero-lead">
+          I'm an undergraduate student specializing in <strong>Signal Processing</strong>, <strong>Artificial Intelligence</strong>, and <strong>Telecommunication Engineering</strong>—bridging embedded hardware with intelligent systems.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="DSC_8682.JPG" alt="Pinggala Wisnu" />
+          <!-- Ganti div .photo-placeholder ini dengan: <img src="foto-kamu.jpg" alt="Pinggala Wisnu"> -->
+          <div class="photo-placeholder" >
+            <span>PW</span>
+            <small>Your Photo Here</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section section-alt">
+    <div class="container split-layout">
+      <div class="section-heading">
+        <p class="kicker">ABOUT</p>
+        <h2>Bridging Signals, Hardware, and Intelligence.</h2>
+      </div>
+      <div class="section-body">
+        <p>
+          Currently based in Indonesia and China, I am pursuing a 2+2 double degree in <strong>Internet Engineering Technology</strong> at Politeknik Elektronika Negeri Surabaya (PENS) and <strong>Telecommunication Engineering</strong> at Shandong University of Science and Technology (SDUST).
+        </p>
+        <p>
+          My academic and engineering focus centers on Digital Signal Processing (DSP), RF &amp; Wireless Communications, Computer Vision, and AIoT systems. I enjoy turning theoretical signal analysis and machine learning models into reliable, real-world prototypes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education / Qualifications Section -->
+  <section id="education" class="section">
+    <div class="container split-layout">
+      <div class="section-heading">
+        <p class="kicker">QUALIFICATIONS</p>
+        <h2>Academic Background</h2>
+      </div>
+      <div class="section-body">
+        <div class="edu-item">
+          <span class="edu-year">Double Degree Program</span>
+          <h3>Shandong University of Science and Technology (山东科技大学)</h3>
+          <p class="edu-degree">Bachelor of Science in Telecommunication Engineering</p>
+          <p class="edu-desc">Focusing on digital signal processing, electromagnetic waves, wireless communication systems, and image Processing.</p>
+        </div>
+
+        <div class="edu-item">
+          <span class="edu-year">2024 — Present</span>
+          <h3>Politeknik Elektronika Negeri Surabaya (PENS)</h3>
+          <p class="edu-degree">Applied Bachelor (Sarjana Terapan) in Internet Engineering Technology</p>
+          <p class="edu-desc">Specializing in network engineering, embedded IoT architectures, and applied artificial intelligence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise / Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="center-heading">
+        <p class="kicker">EXPERTISE</p>
+        <h2>Technical Focus Areas</h2>
+      </div>
+
+      <div class="three-col-grid">
+        <div class="editorial-card">
+          <span class="card-num">01</span>
+          <h3>Signal Processing &amp; RF</h3>
+          <p>Digital filter design (IIR/FIR), FFT/DFT analysis, MATLAB simulations, impedance matching, and wireless communication fundamentals.</p>
+        </div>
+
+        <div class="editorial-card">
+          <span class="card-num">02</span>
+          <h3>Artificial Intelligence</h3>
+          <p>Computer vision (YOLO), machine learning models (Scikit-Learn, Random Forest, SVM), and biomedical/rPPG signal estimation.</p>
+        </div>
+
+        <div class="editorial-card">
+          <span class="card-num">03</span>
+          <h3>Embedded &amp; IoT Systems</h3>
+          <p>ESP32/MicroPython firmware, LoRaWAN sensor networks, RFID integration, and end-to-end web dashboards (Python Flask, PHP, SQL).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+<section id="projects" class="section">
+    <div class="container">
+      <div class="center-heading">
+        <p class="kicker">SELECTED WORK</p>
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="project-list">
+        <!-- Project 1: BUBO STRAP -->
+        <article class="project-row">
+          <div class="project-thumb">
+            <!-- Jika pakai Flask, ganti src menjadi: {{ url_for('static', filename='images/bubostrap.jpg') }} -->
+            <img src="BuboStrap.jpeg" alt="BUBO STRAP Prototype" />
+          </div>
+          <div class="project-content">
+            <span class="project-tag">AIoT &amp; Computer Vision</span>
+            <h3>BUBO STRAP — Occupational Safety Monitoring System</h3>
+            <p>
+              An AIoT-based health and safety monitoring platform combining ESP32 wearable biometric sensors (MAX30105, MPU6050) with real-time computer vision to detect workplace hazards and monitor worker conditions.
+            </p>
+            <a href="#" class="text-link">View Project Details &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Project 2: Smart Parking using RFID -->
+        <article class="project-row">
+          <div class="project-thumb">
+            <!-- Jika pakai Flask, ganti src menjadi: {{ url_for('static', filename='images/smart-parking.png') }} -->
+            <img src="SmartParking.png" alt="Smart Parking using RFID Prototype" />
+          </div>
+          <div class="project-content">
+            <span class="project-tag">IoT &amp; Embedded Systems</span>
+            <h3>Smart Parking using RFID</h3>
+            <p>
+              An automated smart parking gate prototype integrating RFID (RC522) access control, ESP32, live camera monitoring, and a real-time web dashboard for vehicle entry and exit tracking.
+            </p>
+            <a href="#" class="text-link">View Project Details &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Project 3: Early Heart Condition Screening Framework -->
+        <article class="project-row">
+          <div class="project-thumb">
+            <!-- Jika pakai Flask, ganti src menjadi: {{ url_for('static', filename='images/heart-screening.png') }} -->
+            <img src="rPPg.png" alt="Early Heart Condition Screening Framework" />
+          </div>
+          <div class="project-content">
+            <span class="project-tag">Biomedical Signal &amp; ML</span>
+            <h3>Early Heart Condition Screening Framework</h3>
+            <p>
+              Research framework integrating tabular health indicators with remote Photoplethysmography (rPPG) heart rate estimation and an AI health assistant for accessible early cardiovascular screening.
+            </p>
+            <a href="#" class="text-link">View Research Overview &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-contact">
+    <div class="container contact-box">
+      <p class="kicker">CONTACT</p>
+      <h2>Let's Connect</h2>
+      <p class="contact-lead">
+        Open to research collaborations, engineering projects, and discussions on signal processing, wireless systems, and AI.
+      </p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/pinggalawisnu/" target="_blank" class="btn btn-primary">LinkedIn</a>
+        <a href="mailto:your.email@example.com" class="btn btn-outline">Email Me</a>
+        <a href="#" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="#" target="_blank" class="btn btn-outline">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Pinggala Wisnu Gali Wardhana. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
